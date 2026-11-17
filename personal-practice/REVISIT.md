@@ -4,7 +4,7 @@ Days I want to come back to and re-solve from a blank file.
 
 The rule for getting on here: the day note says I read something from outside
 (an editorial, a hint, a write-up) before the solution was done. This list is
-built from the day notes, so it only has what they record. 18 days out of 138.
+built from the day notes, so it only has what they record. 18 days out of 139.
 
 The plan is a re-solve week in December. No new problems that week. Blank
 file, problem statement only, and I do not open the old day folder until I

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Dates | 1 November 2026 - ongoing |
-| Problems so far | 16 (Day 123 - Day 138) |
+| Problems so far | 17 (Day 123 - Day 139) |
 | Level | Hard |
 | Missed days | 0 |
 | Status | in progress |
@@ -37,7 +37,7 @@ not.
 | Two heaps | 135 |
 | Greedy | 136 |
 | Interval DP | 137 |
-| Divide and conquer counting | 138 |
+| Divide and conquer counting | 138, 139 |
 
 ## Day index
 
@@ -59,6 +59,7 @@ not.
 | 136 | Sat 14 Nov | Candy | Greedy, two passes |
 | 137 | Sun 15 Nov | Burst Balloons | Interval DP |
 | 138 | Mon 16 Nov | Count of Smaller Numbers After Self | Merge sort counting |
+| 139 | Tue 17 Nov | Count of Range Sum | Merge sort on prefix sums |
 
 ## Running notes (month not finished)
 
@@ -76,6 +77,7 @@ not.
   pointer, and every operation has to keep three things in sync. Design problems
   remain my weakest area, which is annoying because they are the ones that come
   up in interviews.
+- **Days 138 and 139 as a pair.** Count of Smaller, then Count of Range Sum. Same merge sort, different thing counted in the merge step. The second one took less time than the first even though it is the harder problem.
 - **Day 123 was a nice surprise.** Trapping Rain Water has been sitting on my
   "scary" list since July and the two-pointer version is eight lines. Most of the work is in believing the invariant, not in writing it.
 

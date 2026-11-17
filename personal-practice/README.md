@@ -4,8 +4,8 @@ My daily algorithm practice. One problem a day, solved in plain JavaScript, with
 my own notes sitting in the same folder as the code so that rereading a day is
 cheaper than re-solving it.
 
-Started 2 July 2026. Latest entry 16 November 2026. That is 138 consecutive
-days, 138 problems, zero missed days.
+Started 2 July 2026. Latest entry 17 November 2026. That is 139 consecutive
+days, 139 problems, zero missed days.
 
 The one rule is one problem a day. Not two, not a batch on Sunday to cover a day
 I skipped. A short evening means an easier problem, a free morning means a hard
@@ -33,7 +33,7 @@ practice/
   month-03-september-medium-2/
   month-04-october-medium-3/
   month-05-november-hard-1/
-  PROGRESS.md       all 138 days in one table
+  PROGRESS.md       all 139 days in one table
   REVISIT.md        the days I flagged for re-solving
   package.json
 ```

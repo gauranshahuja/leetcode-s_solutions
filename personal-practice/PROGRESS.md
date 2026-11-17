@@ -6,9 +6,9 @@ record.
 
 | | |
 |---|---|
-| Streak | 138 days |
+| Streak | 139 days |
 | From | Thu 2 July 2026 |
-| To | Mon 16 November 2026 |
+| To | Tue 17 November 2026 |
 | Missed days | 0 |
 
 Per month:
@@ -17,7 +17,7 @@ Per month:
 - Month 2, August 2026, 31 problems, all Medium.
 - Month 3, September 2026, 30 problems, all Medium.
 - Month 4, October 2026, 31 problems, 25 Medium and 6 Hard.
-- Month 5, November 2026, 16 problems, all Hard.
+- Month 5, November 2026, 17 problems, all Hard.
 
 ## Columns
 
@@ -171,7 +171,7 @@ Per month:
 
 ## Month 5 - November 2026 - Hard
 
-Sixteen days so far, this month is still running.
+Seventeen days so far, this month is still running.
 
 | Day | Date | Problem | LeetCode | Topic | Level | Time | Attempts | Outside help |
 |---|---|---|---|---|---|---|---|---|
@@ -191,33 +191,34 @@ Sixteen days so far, this month is still running.
 | [136](month-05-november-hard-1/day-136-candy/) | Sat 14 Nov | Candy | 135 | Greedy, two passes | Hard | ~45 min | 2 |  |
 | [137](month-05-november-hard-1/day-137-burst-balloons/) | Sun 15 Nov | Burst Balloons | 312 | Interval DP | Hard | ~3 hr | 4 | editorial, for the key idea |
 | [138](month-05-november-hard-1/day-138-count-of-smaller-numbers-after-self/) | Mon 16 Nov | Count of Smaller Numbers After Self | 315 | Merge sort with index tracking | Hard | ~1 hr 30 min | 3 |  |
+| [139](month-05-november-hard-1/day-139-count-of-range-sum/) | Tue 17 Nov | Count of Range Sum | 327 | Merge sort on prefix sums | Hard | ~1 hr 15 min | 2 |  |
 
 ## Running totals
 
-As of day 138, Mon 16 November 2026.
+As of day 139, Tue 17 November 2026.
 
 | | |
 |---|---|
-| Days solved | 138 |
+| Days solved | 139 |
 | Days missed | 0 |
 | Easy | 30 |
 | Medium | 86 |
-| Hard | 22 |
+| Hard | 23 |
 
-Rows by month: 30 + 31 + 30 + 31 + 16 = 138.
+Rows by month: 30 + 31 + 30 + 31 + 17 = 139.
 
 Attempts:
 
 | Attempts | Days |
 |---|---|
 | 1 | 16 |
-| 2 | 66 |
+| 2 | 67 |
 | 3 | 43 |
 | 4 | 13 |
 
 First-attempt days: 003, 009, 021, 023, 045, 054, 059, 065, 069, 073, 080, 098, 112, 117, 118, 120. Day 073 also needed one fix for `""`.
 
-Outside help, 18 of 138 days:
+Outside help, 18 of 139 days:
 
 | Day | Problem | What I read |
 |---|---|---|
@@ -240,7 +241,7 @@ Outside help, 18 of 138 days:
 | [134](month-05-november-hard-1/day-134-lfu-cache/) | LFU Cache | the hints on the problem page |
 | [137](month-05-november-hard-1/day-137-burst-balloons/) | Burst Balloons | editorial, for the key idea |
 
-An hour or more: 17 days (036, 060, 076, 088, 093, 100, 102, 109, 123, 124, 127, 128, 130, 131, 134, 137, 138).
+An hour or more: 18 days (036, 060, 076, 088, 093, 100, 102, 109, 123, 124, 127, 128, 130, 131, 134, 137, 138, 139).
 Longest: day 137, Burst Balloons, ~3 hr.
 
 The days to re-solve from a blank file are in [REVISIT.md](REVISIT.md).
