@@ -6,9 +6,9 @@ record.
 
 | | |
 |---|---|
-| Streak | 139 days |
+| Streak | 154 days |
 | From | Thu 2 July 2026 |
-| To | Tue 17 November 2026 |
+| To | Wed 2 December 2026 |
 | Missed days | 0 |
 
 Per month:
@@ -17,7 +17,8 @@ Per month:
 - Month 2, August 2026, 31 problems, all Medium.
 - Month 3, September 2026, 30 problems, all Medium.
 - Month 4, October 2026, 31 problems, 25 Medium and 6 Hard.
-- Month 5, November 2026, 17 problems, all Hard.
+- Month 5, November 2026, 30 problems, all Hard.
+- Month 6, December 2026, 2 problems so far, all Hard.
 
 ## Columns
 
@@ -171,7 +172,6 @@ Per month:
 
 ## Month 5 - November 2026 - Hard
 
-Seventeen days so far, this month is still running.
 
 | Day | Date | Problem | LeetCode | Topic | Level | Time | Attempts | Outside help |
 |---|---|---|---|---|---|---|---|---|
@@ -192,33 +192,55 @@ Seventeen days so far, this month is still running.
 | [137](month-05-november-hard-1/day-137-burst-balloons/) | Sun 15 Nov | Burst Balloons | 312 | Interval DP | Hard | ~3 hr | 4 | editorial, for the key idea |
 | [138](month-05-november-hard-1/day-138-count-of-smaller-numbers-after-self/) | Mon 16 Nov | Count of Smaller Numbers After Self | 315 | Merge sort with index tracking | Hard | ~1 hr 30 min | 3 |  |
 | [139](month-05-november-hard-1/day-139-count-of-range-sum/) | Tue 17 Nov | Count of Range Sum | 327 | Merge sort on prefix sums | Hard | ~1 hr 15 min | 2 |  |
+| [140](month-05-november-hard-1/day-140-longest-increasing-path-in-a-matrix/) | Wed 18 Nov | Longest Increasing Path in a Matrix | 329 | DFS with memo on a grid | Hard | ~50 min | 2 |  |
+| [141](month-05-november-hard-1/day-141-sliding-window-median/) | Thu 19 Nov | Sliding Window Median | 480 | Two heaps with lazy deletion | Hard | ~1 hr 50 min | 4 |  |
+| [142](month-05-november-hard-1/day-142-swim-in-rising-water/) | Fri 20 Nov | Swim in Rising Water | 778 | Dijkstra on the max edge | Hard | ~45 min | 2 |  |
+| [143](month-05-november-hard-1/day-143-distinct-subsequences/) | Sat 21 Nov | Distinct Subsequences | 115 | 2D DP | Hard | ~55 min | 3 |  |
+| [144](month-05-november-hard-1/day-144-maximal-rectangle/) | Sun 22 Nov | Maximal Rectangle | 85 | Histogram per row plus a monotonic stack | Hard | ~40 min | 2 |  |
+| [145](month-05-november-hard-1/day-145-minimum-number-of-refueling-stops/) | Mon 23 Nov | Minimum Number of Refueling Stops | 871 | Greedy with a max-heap | Hard | ~1 hr 10 min | 3 | a hint, for the "refuel retroactively" idea |
+| [146](month-05-november-hard-1/day-146-reverse-pairs/) | Tue 24 Nov | Reverse Pairs | 493 | Merge sort counting | Hard | ~35 min | 1 |  |
+| [147](month-05-november-hard-1/day-147-critical-connections-in-a-network/) | Wed 25 Nov | Critical Connections in a Network | 1192 | Tarjan's bridges | Hard | ~1 hr 30 min | 3 | read about low-link values |
+| [148](month-05-november-hard-1/day-148-shortest-path-visiting-all-nodes/) | Thu 26 Nov | Shortest Path Visiting All Nodes | 847 | BFS over (node, mask) | Hard | ~1 hr | 3 |  |
+| [149](month-05-november-hard-1/day-149-the-skyline-problem/) | Fri 27 Nov | The Skyline Problem | 218 | Sweep line with a max-heap | Hard | ~2 hr 10 min | 4 | editorial, for the event ordering at equal x |
+| [150](month-05-november-hard-1/day-150-minimum-cost-to-cut-a-stick/) | Sat 28 Nov | Minimum Cost to Cut a Stick | 1547 | Interval DP | Hard | ~50 min | 2 |  |
+| [151](month-05-november-hard-1/day-151-word-break-ii/) | Sun 29 Nov | Word Break II | 140 | Backtracking with memo | Hard | ~45 min | 2 |  |
+| [152](month-05-november-hard-1/day-152-split-array-largest-sum/) | Mon 30 Nov | Split Array Largest Sum | 410 | Binary search on the answer | Hard | ~40 min | 2 |  |
+
+## Month 6 - December 2026 - Hard, tier 2
+
+Two days so far, this month is still running.
+
+| Day | Date | Problem | LeetCode | Topic | Level | Time | Attempts | Outside help |
+|---|---|---|---|---|---|---|---|---|
+| [153](month-06-december-hard-2/day-153-bus-routes/) | Tue 1 Dec | Bus Routes | 815 | BFS over routes | Hard | ~1 hr | 3 |  |
+| [154](month-06-december-hard-2/day-154-sliding-puzzle/) | Wed 2 Dec | Sliding Puzzle | 773 | BFS over board states | Hard | ~40 min | 2 |  |
 
 ## Running totals
 
-As of day 139, Tue 17 November 2026.
+As of day 154, Wed 2 December 2026.
 
 | | |
 |---|---|
-| Days solved | 139 |
+| Days solved | 154 |
 | Days missed | 0 |
 | Easy | 30 |
 | Medium | 86 |
-| Hard | 23 |
+| Hard | 38 |
 
-Rows by month: 30 + 31 + 30 + 31 + 17 = 139.
+Rows by month: 30 + 31 + 30 + 31 + 30 + 2 = 154.
 
 Attempts:
 
 | Attempts | Days |
 |---|---|
-| 1 | 16 |
-| 2 | 67 |
-| 3 | 43 |
-| 4 | 13 |
+| 1 | 17 |
+| 2 | 74 |
+| 3 | 48 |
+| 4 | 15 |
 
-First-attempt days: 003, 009, 021, 023, 045, 054, 059, 065, 069, 073, 080, 098, 112, 117, 118, 120. Day 073 also needed one fix for `""`.
+First-attempt days: 003, 009, 021, 023, 045, 054, 059, 065, 069, 073, 080, 098, 112, 117, 118, 120, 146. Day 073 also needed one fix for `""`.
 
-Outside help, 18 of 139 days:
+Outside help, 21 of 154 days:
 
 | Day | Problem | What I read |
 |---|---|---|
@@ -240,8 +262,11 @@ Outside help, 18 of 139 days:
 | [128](month-05-november-hard-1/day-128-wildcard-matching/) | Wildcard Matching | editorial, for why one star is enough |
 | [134](month-05-november-hard-1/day-134-lfu-cache/) | LFU Cache | the hints on the problem page |
 | [137](month-05-november-hard-1/day-137-burst-balloons/) | Burst Balloons | editorial, for the key idea |
+| [145](month-05-november-hard-1/day-145-minimum-number-of-refueling-stops/) | Minimum Number of Refueling Stops | a hint, for the "refuel retroactively" idea |
+| [147](month-05-november-hard-1/day-147-critical-connections-in-a-network/) | Critical Connections in a Network | read about low-link values |
+| [149](month-05-november-hard-1/day-149-the-skyline-problem/) | The Skyline Problem | editorial, for the event ordering at equal x |
 
-An hour or more: 18 days (036, 060, 076, 088, 093, 100, 102, 109, 123, 124, 127, 128, 130, 131, 134, 137, 138, 139).
+An hour or more: 24 days (036, 060, 076, 088, 093, 100, 102, 109, 123, 124, 127, 128, 130, 131, 134, 137, 138, 139, 141, 145, 147, 148, 149, 153).
 Longest: day 137, Burst Balloons, ~3 hr.
 
 The days to re-solve from a blank file are in [REVISIT.md](REVISIT.md).

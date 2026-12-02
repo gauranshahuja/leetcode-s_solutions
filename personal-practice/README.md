@@ -4,8 +4,8 @@ My daily algorithm practice. One problem a day, solved in plain JavaScript, with
 my own notes sitting in the same folder as the code so that rereading a day is
 cheaper than re-solving it.
 
-Started 2 July 2026. Latest entry 17 November 2026. That is 139 consecutive
-days, 139 problems, zero missed days.
+Started 2 July 2026. Latest entry 2 December 2026. That is 154 consecutive
+days, 154 problems, zero missed days.
 
 The one rule is one problem a day. Not two, not a batch on Sunday to cover a day
 I skipped. A short evening means an easier problem, a free morning means a hard
@@ -33,7 +33,8 @@ practice/
   month-03-september-medium-2/
   month-04-october-medium-3/
   month-05-november-hard-1/
-  PROGRESS.md       all 139 days in one table
+  month-06-december-hard-2/
+  PROGRESS.md       all 154 days in one table
   REVISIT.md        the days I flagged for re-solving
   package.json
 ```
@@ -79,7 +80,8 @@ node lib/run-all.js day-04
 | [Month 2](month-02-august-medium-1/README.md) | August 2026 | 31 | Medium, tier 1 |
 | [Month 3](month-03-september-medium-2/README.md) | September 2026 | 30 | Medium, tier 2 |
 | [Month 4](month-04-october-medium-3/README.md) | October 2026 | 31 | Medium, tier 3 (six tagged Hard) |
-| [Month 5](month-05-november-hard-1/README.md) | November 2026, in progress | 16 so far | Hard, tier 1 |
+| [Month 5](month-05-november-hard-1/README.md) | November 2026 | 30 | Hard, tier 1 |
+| [Month 6](month-06-december-hard-2/README.md) | December 2026, in progress | 2 so far | Hard, tier 2 |
 
 The full day-by-day table is in [PROGRESS.md](PROGRESS.md). The days I was not
 happy with, and want to re-solve from a blank file, are listed in

@@ -4,9 +4,9 @@ Days I want to come back to and re-solve from a blank file.
 
 The rule for getting on here: the day note says I read something from outside
 (an editorial, a hint, a write-up) before the solution was done. This list is
-built from the day notes, so it only has what they record. 18 days out of 139.
+built from the day notes, so it only has what they record. 21 days out of 154.
 
-The plan is a re-solve week in December. No new problems that week. Blank
+The plan is a re-solve week in December, now the week of 7 December. No new problems that week. Blank
 file, problem statement only, and I do not open the old day folder until I
 have either got it or properly stopped.
 
@@ -27,6 +27,9 @@ Day 138's note names this month's five help days (124, 127, 128, 134 and 137) as
 | [127](month-05-november-hard-1/day-127-regular-expression-matching/) | Regular Expression Matching | Read a hint for the two-branch star rule at the hour mark. |
 | [134](month-05-november-hard-1/day-134-lfu-cache/) | LFU Cache | Got to frequency buckets on my own, then after about fifty minutes read the hint for the piece that makes it O(1). |
 | [137](month-05-november-hard-1/day-137-burst-balloons/) | Burst Balloons | About an hour and forty minutes on the wrong subproblem, then read the editorial for the key idea. |
+| [145](month-05-november-hard-1/day-145-minimum-number-of-refueling-stops/) | Minimum Number of Refueling Stops | Read a hint for the "refuel retroactively" idea. |
+| [147](month-05-november-hard-1/day-147-critical-connections-in-a-network/) | Critical Connections in a Network | Read about low-link values before Tarjan made sense. |
+| [149](month-05-november-hard-1/day-149-the-skyline-problem/) | The Skyline Problem | Read the editorial for the event ordering at equal x. |
 
 ## Only a follow-up or a faster version came from outside
 
